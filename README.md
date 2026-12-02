@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/manvithnaik10/leetcode/tree/master/0015-3sum) |
 | [0160-intersection-of-two-linked-lists](https://github.com/manvithnaik10/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 ## Database
 |  |
@@ -26,4 +27,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0263-ugly-number](https://github.com/manvithnaik10/leetcode/tree/master/0263-ugly-number) |
+## Array
+|  |
+| ------- |
+| [0015-3sum](https://github.com/manvithnaik10/leetcode/tree/master/0015-3sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/manvithnaik10/leetcode/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
