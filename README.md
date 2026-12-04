@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/manvithnaik10/leetcode/tree/master/0066-plus-one) |
 | [0263-ugly-number](https://github.com/manvithnaik10/leetcode/tree/master/0263-ugly-number) |
 | [0633-sum-of-square-numbers](https://github.com/manvithnaik10/leetcode/tree/master/0633-sum-of-square-numbers) |
 ## Array
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/manvithnaik10/leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/manvithnaik10/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/manvithnaik10/leetcode/tree/master/0018-4sum) |
+| [0066-plus-one](https://github.com/manvithnaik10/leetcode/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manvithnaik10/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/manvithnaik10/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0881-boats-to-save-people](https://github.com/manvithnaik10/leetcode/tree/master/0881-boats-to-save-people) |
