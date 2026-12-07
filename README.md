@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/manvithnaik10/leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/manvithnaik10/leetcode/tree/master/0066-plus-one) |
 | [0263-ugly-number](https://github.com/manvithnaik10/leetcode/tree/master/0263-ugly-number) |
 | [0633-sum-of-square-numbers](https://github.com/manvithnaik10/leetcode/tree/master/0633-sum-of-square-numbers) |
@@ -82,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/manvithnaik10/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/manvithnaik10/leetcode/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/manvithnaik10/leetcode/tree/master/0680-valid-palindrome-ii) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/manvithnaik10/leetcode/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
