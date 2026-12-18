@@ -1,6 +1,6 @@
 class Solution {
 public:
-    void Print(int index,vector<int> &ds,vector<int> &candidates,vector<vector<int>> &ans,int target,int n)
+    void Print(int index,vector<int> &ds,vector<int> &candidates,vector<vector<int>> &ans,int &target,int n)
     {
         if(index >= n){
             if(target == 0){
@@ -13,12 +13,14 @@ public:
          if(candidates[index] <= target){
         //pick
         ds.push_back(candidates[index]);
-      
+        target = target - candidates[index];
+
         // when same element can be done 
-        Print(index,ds,candidates,ans, target - candidates[index],n);
+        Print(index,ds,candidates,ans,target,n);
         
         //not pick
         ds.pop_back();
+        target = target + candidates[index];
          }
 
          //not pick condition
