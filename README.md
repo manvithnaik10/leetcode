@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/manvithnaik10/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/manvithnaik10/leetcode/tree/master/0018-4sum) |
 | [0066-plus-one](https://github.com/manvithnaik10/leetcode/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/manvithnaik10/leetcode/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manvithnaik10/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/manvithnaik10/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0881-boats-to-save-people](https://github.com/manvithnaik10/leetcode/tree/master/0881-boats-to-save-people) |
@@ -146,4 +147,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/manvithnaik10/leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/manvithnaik10/leetcode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/manvithnaik10/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
