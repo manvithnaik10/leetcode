@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/manvithnaik10/leetcode/tree/master/0022-generate-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manvithnaik10/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/manvithnaik10/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0392-is-subsequence](https://github.com/manvithnaik10/leetcode/tree/master/0392-is-subsequence) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/manvithnaik10/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0022-generate-parentheses](https://github.com/manvithnaik10/leetcode/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/manvithnaik10/leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/manvithnaik10/leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/manvithnaik10/leetcode/tree/master/0392-is-subsequence) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/manvithnaik10/leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/manvithnaik10/leetcode/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/manvithnaik10/leetcode/tree/master/0078-subsets) |
 ## Bit Manipulation
@@ -182,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1441-build-an-array-with-stack-operations](https://github.com/manvithnaik10/leetcode/tree/master/1441-build-an-array-with-stack-operations) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/manvithnaik10/leetcode/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
